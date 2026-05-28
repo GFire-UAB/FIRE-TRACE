@@ -1,0 +1,16 @@
+name: fire-trace
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - rasterio
+  - geopandas
+  - shapely
+  - opencv
+  - affine
+  - pyogrio
+  - pip
+  - pip:
+      - alpha-shapes

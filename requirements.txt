@@ -1,0 +1,9 @@
+numpy
+scipy
+rasterio
+geopandas
+shapely
+opencv-python
+alpha-shapes
+affine
+pyogrio

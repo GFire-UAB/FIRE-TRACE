@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+
+# Generated outputs
+Output/**
+Results/**
+Calibration/**
+
+!Output/.gitkeep
+!Results/.gitkeep
+!Calibration/.gitkeep

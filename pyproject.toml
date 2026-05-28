@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fire-trace"
+version = "0.1.0"
+description = "Automatic wildfire perimeter extraction from airborne LWIR/RGBN imagery."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-3.0-only" }
+dependencies = [
+  "numpy",
+  "scipy",
+  "rasterio",
+  "geopandas",
+  "shapely",
+  "opencv-python",
+  "alpha-shapes",
+  "affine",
+  "pyogrio"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

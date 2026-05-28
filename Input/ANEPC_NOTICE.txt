@@ -1,0 +1,7 @@
+ANEPC AIRBORNE IMAGES NOTICE
+
+The RGBN and LWIR example images contained in this directory are ANEPC airborne images.
+
+These images are included in this repository with authorization from ANEPC for the purpose of allowing users to test the code on real example images.
+
+When referring to these files, please identify them as ANEPC airborne images.

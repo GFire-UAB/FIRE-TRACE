@@ -1,0 +1,18 @@
+{
+  "burning": {
+    "lwir": {
+      "vmin_percentile": 10,
+      "vmax_percentile": 93.5
+    },
+    "nbtr": {
+      "vmin_percentile": 90,
+      "vmax_percentile": 99.992
+    }
+  },
+  "burned": {
+    "nbtr": {
+      "vmin_percentile": 35,
+      "vmax_percentile": 99.99
+    }
+  }
+}
